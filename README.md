@@ -1,2 +1,4 @@
 # hello-world
-This repository is for practicing the GitHub Flow.
+My name is Varun.
+This repository is for understanding how the GitHub works. 
+I am currently testing the Github Flow through this example. 
